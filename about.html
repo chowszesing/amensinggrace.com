@@ -7,6 +7,9 @@
 <meta name="description" content="林世惞 (Grace)｜Amen Sing Grace 心星療癒工作室 — 以藝術與故事，與內心對話。香港專業輔導協會（HKPCA）候選認證輔導師、認證禪繞畫導師（CZT）、和諧粉彩正指導師。">
 <title>我的簡介與過往活動 | Amen Sing Grace 心星療癒工作室</title>
 <link rel="canonical" href="https://amensing-grace.com/about.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://amensing-grace.com/about.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://amensing-grace.com/sc/about.html">
+<link rel="alternate" hreflang="x-default" href="https://amensing-grace.com/about.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F9F7F2'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%236A533B'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
 <link rel="preload" as="image" href="images/logo_optimized.webp" type="image/webp" fetchpriority="high">
 <link rel="preload" as="image" href="images/light-bulb-896.webp" type="image/webp" imagesrcset="images/light-bulb-480.webp 480w, images/light-bulb-896.webp 896w" imagesizes="(min-width: 1024px) 360px, 100vw" fetchpriority="high">
@@ -40,6 +43,7 @@ svg{width:1.25rem;height:1.25rem;flex:none}
 .pill .short{display:none}
 .pill--on{background:var(--brown);color:#fff;border-color:var(--brown)}
 .pill:active{background:var(--brown);color:#fff}
+.mobile-head__actions{display:flex;align-items:center;gap:.4rem}
 .icon-btn{padding:.625rem;border-radius:.5rem}
 .icon-btn:active{background:var(--beige)}
 .overlay{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.4)}
@@ -71,6 +75,16 @@ main{flex:1;min-width:0;padding-bottom:calc(4.5rem + env(safe-area-inset-bottom)
 .below-fold{content-visibility:auto;contain-intrinsic-size:auto 900px}
 .band{height:1.5rem;background:var(--yellow)}
 @media(min-width:640px){.band{height:2.25rem}}
+
+    /* ---------- 語言切換 ---------- */
+    .lang-btn { display: inline-flex; align-items: center; justify-content: center; height: 1.75rem; padding: 0 0.5rem; border-radius: 9999px; border: 1px solid #E0D9CC; background: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; color: #6A533B; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease; }
+    .lang-btn:hover { background-color: #6A533B; border-color: #6A533B; color: #FFFFFF; }
+    .lang-btn:active { background-color: #523F2C; border-color: #523F2C; color: #FFFFFF; }
+    .lang-toggle { display: flex; align-items: center; justify-content: center; gap: 0.4rem; margin-top: 0.7rem; font-size: 12px; letter-spacing: 0.08em; }
+    .lang-toggle .is-on { color: #6A533B; font-weight: 700; }
+    .lang-toggle .sep { color: #DCD4C6; }
+    .lang-toggle a { color: #8C7A65; text-decoration: underline; text-underline-offset: 3px; }
+    .lang-toggle a:hover { color: #6A533B; }
 
 /* ---------- intro ---------- */
 .intro-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center}
@@ -193,7 +207,10 @@ h1{font-size:26px;font-weight:700;letter-spacing:.025em}
       <a href="index.html" aria-label="返回主頁">
         <picture><source type="image/webp" srcset="images/logo_optimized.webp"><img src="images/logo_light%20yellow.png" alt="Amen Sing Grace 心星療癒工作室" width="640" height="452" fetchpriority="high"></picture>
       </a>
-      <button id="menu-btn" class="icon-btn" aria-label="開啟選單" aria-controls="sidebar" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+      <div class="mobile-head__actions">
+        <a href="sc/about.html" class="lang-btn" hreflang="zh-Hans" lang="zh-Hans" aria-label="切換至簡體中文">简体</a>
+        <button id="menu-btn" class="icon-btn" aria-label="開啟選單" aria-controls="sidebar" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+      </div>
     </div>
     <nav class="quick-nav" aria-label="手機快速導覽">
       <a class="pill" href="index.html">主頁</a>
@@ -211,6 +228,11 @@ h1{font-size:26px;font-weight:700;letter-spacing:.025em}
       <a href="index.html" class="brand" aria-label="返回主頁">
         <picture><source type="image/webp" srcset="images/logo_optimized.webp"><img src="images/logo_light%20yellow.png" alt="Amen Sing Grace 心星療癒工作室" width="640" height="452"></picture>
       </a>
+      <div class="lang-toggle">
+        <span class="is-on">繁體</span>
+        <span class="sep">/</span>
+        <a href="sc/about.html" hreflang="zh-Hans" lang="zh-Hans">简体</a>
+      </div>
       <nav class="nav">
         <a href="index.html"><span>主頁</span><span>›</span></a>
         <a href="about.html" aria-current="page"><span>我的簡介</span><span>›</span></a>

@@ -7,6 +7,9 @@
   <meta name="description" content="Amen Sing Grace 心星療癒工作室 — 與你一起，找回失落的自己，看見自己的美好。提供個人輔導及藝術心靈療愈工作坊。">
   <title>Amen Sing Grace | 心星療癒工作室</title>
   <link rel="canonical" href="https://amensing-grace.com/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://amensing-grace.com/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://amensing-grace.com/sc/">
+  <link rel="alternate" hreflang="x-default" href="https://amensing-grace.com/">
   <link rel="preload" as="image" href="images/Header.jpg" fetchpriority="high">
   <link rel="preload" as="image" href="images/logo_optimized.webp" type="image/webp" fetchpriority="high">
   <style>
@@ -312,6 +315,16 @@
     aside::-webkit-scrollbar { width: 4px; }
     aside::-webkit-scrollbar-thumb { background-color: #DFD8CA; border-radius: 4px; }
 
+    /* ---------- 語言切換 ---------- */
+    .lang-btn { display: inline-flex; align-items: center; justify-content: center; height: 1.75rem; padding: 0 0.5rem; border-radius: 9999px; border: 1px solid #E0D9CC; background: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; color: #6A533B; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease; }
+    .lang-btn:hover { background-color: #6A533B; border-color: #6A533B; color: #FFFFFF; }
+    .lang-btn:active { background-color: #523F2C; border-color: #523F2C; color: #FFFFFF; }
+    .lang-toggle { display: flex; align-items: center; justify-content: center; gap: 0.4rem; margin-top: 0.7rem; font-size: 12px; letter-spacing: 0.08em; }
+    .lang-toggle .is-on { color: #6A533B; font-weight: 700; }
+    .lang-toggle .sep { color: #DCD4C6; }
+    .lang-toggle a { color: #8C7A65; text-decoration: underline; text-underline-offset: 3px; }
+    .lang-toggle a:hover { color: #6A533B; }
+
     /* Logo 圖片尺寸控制 */
     .logo-mobile { height: 46px; width: auto; object-fit: contain; filter: contrast(1.12) saturate(1.15); }
     .logo-sidebar { max-width: 175px; height: auto; object-fit: contain; }
@@ -401,11 +414,14 @@
       <a href="#home" class="flex items-center">
         <picture><source type="image/webp" srcset="images/logo_optimized.webp"><img src="images/logo_light%20yellow.png" alt="Amen Sing Grace 心星療癒工作室" class="logo-mobile" width="640" height="452" fetchpriority="high"></picture>
       </a>
-      <button id="mobile-menu-btn" aria-label="開啟選單" class="p-2.5 text-primary active-bg-beige rounded-lg transition-colors">
+      <div class="flex items-center gap-1.5">
+        <a href="sc/index.html" class="lang-btn" hreflang="zh-Hans" lang="zh-Hans" aria-label="切換至簡體中文">简体</a>
+        <button id="mobile-menu-btn" aria-label="開啟選單" class="p-2.5 text-primary active-bg-beige rounded-lg transition-colors">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
-      </button>
+        </button>
+      </div>
     </div>
 
     <!-- 手機端手指滑動快速跳轉導覽條 -->
@@ -429,6 +445,11 @@
         <a href="#home" class="flex flex-col items-center group">
           <picture><source type="image/webp" srcset="images/logo_optimized.webp"><img src="images/logo_light%20yellow.png" alt="Amen Sing Grace 心星療癒工作室" class="logo-sidebar group-hover-scale transition-transform" width="640" height="452" fetchpriority="high"></picture>
         </a>
+        <div class="lang-toggle">
+          <span class="is-on">繁體</span>
+          <span class="sep">/</span>
+          <a href="sc/index.html" hreflang="zh-Hans" lang="zh-Hans">简体</a>
+        </div>
       </div>
 
       <!-- 2. 左側主導覽選單 -->
